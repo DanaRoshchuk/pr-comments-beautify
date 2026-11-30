@@ -15,3 +15,5 @@ resource "terraform_data" "first" {
 resource "terraform_data" "second" {
   input = local.stage
 }
+
+# s02 retrigger 1

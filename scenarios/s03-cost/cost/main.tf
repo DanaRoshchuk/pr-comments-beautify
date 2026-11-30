@@ -33,3 +33,5 @@ resource "aws_instance" "web" {
     Name = "s41351-${local.stage}"
   }
 }
+
+# s02 retrigger 1
