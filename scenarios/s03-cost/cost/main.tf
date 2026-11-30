@@ -13,7 +13,7 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "pr"
+  stage = "pr1"
 }
 
 provider "aws" {
