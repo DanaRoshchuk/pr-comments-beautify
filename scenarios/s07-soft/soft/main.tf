@@ -12,3 +12,4 @@ locals {
 resource "terraform_data" "soft_marker" {
   input = local.stage
 }
+# s07 retrigger 1
