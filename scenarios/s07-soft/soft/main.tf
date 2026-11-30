@@ -6,9 +6,11 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "base"
+  stage = "pr"
 }
 
 resource "terraform_data" "soft_marker" {
   input = local.stage
 }
+# s07 retrigger 1
+# s07 retrigger 2
