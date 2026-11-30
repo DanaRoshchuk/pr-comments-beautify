@@ -11,3 +11,5 @@ locals {
 resource "terraform_data" "advisory_marker" {
   input = local.stage
 }
+
+# s06 retrigger 1

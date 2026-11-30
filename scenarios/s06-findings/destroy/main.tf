@@ -21,3 +21,5 @@ resource "terraform_data" "gone" {
   count = local.stage == "base" ? 1 : 0
   input = "removed on the PR branch"
 }
+
+# s06 retrigger 1
