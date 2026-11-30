@@ -5,7 +5,7 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "PR"
+  stage = "PR2"
 }
 
 resource "terraform_data" "first" {
