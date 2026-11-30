@@ -13,7 +13,7 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "base"
+  stage = "pr1"
 }
 
 provider "aws" {
@@ -33,3 +33,5 @@ resource "aws_instance" "web" {
     Name = "s41351-${local.stage}"
   }
 }
+
+# s02 retrigger 1
