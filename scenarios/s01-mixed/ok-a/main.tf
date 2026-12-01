@@ -5,7 +5,7 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "PR6"
+  stage = "PR7"
 }
 
 # Updated in place when stage changes.
