@@ -5,9 +5,13 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "base"
+  stage = "pr"
 }
 
 resource "terraform_data" "advisory_marker" {
   input = local.stage
 }
+
+# s06 retrigger 1
+# s06 retrigger 2
+# s06 retrigger 5

@@ -6,7 +6,7 @@ terraform {
 
 locals {
   # Base branch: "base". PR branch: "pr".
-  stage = "base"
+  stage = "pr"
 }
 
 resource "terraform_data" "keep" {
@@ -21,3 +21,7 @@ resource "terraform_data" "gone" {
   count = local.stage == "base" ? 1 : 0
   input = "removed on the PR branch"
 }
+
+# s06 retrigger 1
+# s06 retrigger 2
+# s06 retrigger 5
